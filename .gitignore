@@ -1,0 +1,10 @@
+node_modules
+dist
+server/uploads
+dev.db
+dev.db-journal
+frontend.err.log
+frontend.out.log
+backend.err.log
+backend.out.log
+.env
